@@ -43,5 +43,5 @@
     <attribute code="W7" label="W/C Van BARIATRIC ZRH WC" color="#B98CE0" tooltip="W/C VAN BARIATRIC (ZRH W/C)" />
   </attributes>
   <infoBar sites="true" ppl="false" web="false" taxi="false" pre="false" />
-  <samsara enabled="false" />
+  <samsara enabled="true" />
 </fleet>
