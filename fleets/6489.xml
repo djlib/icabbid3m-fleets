@@ -46,5 +46,5 @@
     <attribute code="H1" label="BH Amby Restraint" color="#E8E6DF" tooltip="BH Amby Restraint" />
   </attributes>
   <infoBar sites="true" ppl="false" web="false" taxi="false" pre="false" />
-  <samsara enabled="true" />
+  <samsara enabled="true" timeZone="America/Chicago" />
 </fleet>
