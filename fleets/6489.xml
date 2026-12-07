@@ -45,6 +45,6 @@
     <attribute code="H2" label="BH Bari Amby Restraints" color="#E8E6DF" tooltip="BH Bari Amby Restraints" />
     <attribute code="H1" label="BH Amby Restraint" color="#E8E6DF" tooltip="BH Amby Restraint" />
   </attributes>
-  <infoBar sites="true" ppl="false" web="false" taxi="false" pre="false" />
+  <infoBar visible="true" cost="true" price="true" web="false" app="true" sites="true" ppl="false" taxi="false" pre="false" />
   <samsara enabled="true" timeZone="America/Chicago" />
 </fleet>
