@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fleet coid="6489">
+  <portal url="https://console4.icabbi.us/" />
+  <attributes badges="true" tooltips="true">
+    <!-- Imported from the live FleetSync Chrome Extension settings. -->
+    <attribute code="1" label="Car Seat" color="#E8E6DF" tooltip="Car seat required" />
+    <attribute code="2" label="+1 Rider" color="#E8E6DF" tooltip="Additional passenger" />
+    <attribute code="3" label="Animal" color="#E8E6DF" tooltip="Service or support animal" />
+    <attribute code="4" label="O-Cushion" color="#E8E6DF" tooltip="Ortho cushion" />
+    <attribute code="A" label="Leg A" color="#EFE3CE" tooltip="First leg of multi-leg trip" />
+    <attribute code="B" label="Leg B" color="#D9B87F" tooltip="Second leg of multi-leg trip" />
+    <attribute code="C" label="D-Confirmed" color="#7EFF6B" tooltip="Confirmed by dispatch" />
+    <attribute code="E" label="D2D &amp; Steps" color="#FFB020" tooltip="Door-to-door with steps" />
+    <attribute code="F" label="Female" color="#E8E6DF" tooltip="Female passenger" />
+    <attribute code="G" label="D2D" color="#E8E6DF" tooltip="Door-to-door service" />
+    <attribute code="H" label="Hospital Discharge" color="#FFB020" tooltip="Hospital discharge trip" />
+    <attribute code="K" label="Credentialed" color="#FFB020" tooltip="Credentialed driver required" />
+    <attribute code="L" label="Life Trained" color="#FFB020" tooltip="Life support trained driver" />
+    <attribute code="M" label="Male" color="#E8E6DF" tooltip="Male passenger" />
+    <attribute code="N" label="NotConfirmed" color="#FF5252" tooltip="Trip not confirmed" />
+    <attribute code="O" label="OutOfArea" color="#FF5252" tooltip="Out of service area" />
+    <attribute code="P" label="PPO" color="#E8E6DF" tooltip="Preferred Provider Organization" />
+    <attribute code="Q" label="A Leg X/NS" color="#FF5252" tooltip="Leg cancelled or no-show" />
+    <attribute code="S" label="Confirmed" color="#7EFF6B" tooltip="Trip confirmed" />
+    <attribute code="T" label="Test" color="#F4F3EF" tooltip="Test booking" />
+    <attribute code="Y" label="AutoConfirmed" color="#C8F5BE" tooltip="Automatically confirmed" />
+    <attribute code="Z" label="Unreliable" color="#FF5252" tooltip="Unreliable passenger" />
+    <attribute code="A3" label="MAS-Amb" color="#FFB020" tooltip="MAS ambulatory assist" />
+    <attribute code="B8" label="B2B" color="#E8E6DF" tooltip="Back-to-base trip" />
+    <attribute code="B9" label="Break" color="#E8E6DF" tooltip="Driver break period" />
+    <attribute code="P1" label="Paused" color="#FF5252" tooltip="Trip currently paused" />
+    <attribute code="R4" label="Sedan" color="#A9CEF4" tooltip="Standard sedan vehicle" />
+    <attribute code="S1" label="Stretcher Assist" color="#A8E6DE" tooltip="Stretcher assist required" />
+    <attribute code="S3" label="MAS-Stretcher" color="#5FC4B5" tooltip="MAS stretcher transport" />
+    <attribute code="S4" label="Standard" color="#F4F3EF" tooltip="Standard Ride" />
+    <attribute code="S8" label="Stretcher" color="#5FC4B5" tooltip="Stretcher transport Van" />
+    <attribute code="S9" label="Bariatric Stretcher" color="#5FC4B5" tooltip="Bariatric stretcher van" />
+    <attribute code="V4" label="Minivan" color="#A9CEF4" tooltip="Standard passenger van" />
+    <attribute code="W3" label="MAS-W/C" color="#B98CE0" tooltip="MAS Wheelchair Transport" />
+    <attribute code="W4" label="W/C Van BYO WC" color="#DCC4F0" tooltip="W/C VAN REGULAR (BYO W/C)" />
+    <attribute code="W5" label="W/C Van ZRH WC" color="#DCC4F0" tooltip="W/C VAN REGULAR (ZRH W/C)" />
+    <attribute code="W6" label="W/C Van BARIATRIC BYO WC" color="#B98CE0" tooltip="W/C VAN BARIATRIC (BYO W/C)" />
+    <attribute code="W7" label="W/C Van BARIATRIC ZRH WC" color="#B98CE0" tooltip="W/C VAN BARIATRIC (ZRH W/C)" />
+  </attributes>
+  <infoBar sites="true" ppl="false" web="false" taxi="false" pre="false" />
+  <samsara enabled="false" />
+</fleet>
